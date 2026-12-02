@@ -39,3 +39,7 @@ At the highest flow, the coarse, medium and fine meshes contained 10,176, 25,440
 ## Bench validation
 
 Cold-plate measurements are pending. The first comparison would use thermocouples near the outlet-side base hot spot at 0.12 and 0.18 L/min, with the inlet held at 25 °C. The lower-flow prediction lies only 0.088 K above the limit, so the temperature uncertainty matters to that comparison. Measuring flow and mixed inlet and outlet temperatures would close the water-side heat balance. Pressure taps at the channel ends would test the reported pressure drop. Taps across the fittings would also include manifold and fitting losses.
+
+## More case studies
+
+- [Interface capturing for two-phase flow: Level Set vs Phase Field on a rising-bubble benchmark](rising-bubble-benchmark/README.md). Numerical verification against Hysing et al. (2009). Shows why a Phase Field mobility tuned on one mesh does not carry over to a finer mesh.
