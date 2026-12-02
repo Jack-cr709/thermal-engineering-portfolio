@@ -43,3 +43,4 @@ Cold-plate measurements are pending. The first comparison would use thermocouple
 ## More case studies
 
 - [Interface capturing for two-phase flow: Level Set vs Phase Field on a rising-bubble benchmark](rising-bubble-benchmark/README.md). Numerical verification against Hysing et al. (2009). Shows why a Phase Field mobility tuned on one mesh does not carry over to a finer mesh.
+- [Single-bubble nucleate boiling on a superheated wall](nucleate-boiling-bubble/README.md). Level Set with a hand-written Lee phase-change model. Bubble growth, necking and departure at 6 K and 10 K wall superheat, plus the first model that ran away into a vapour film and why.
